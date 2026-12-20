@@ -21,7 +21,8 @@ small.dont-index{display:none;}
   }
   
 </style>
-<div class="roll-minimized"><ul><li><a href="2025-05-12-verbal-aggression">Verbal aggression for profit and fun</a></li>
+<div class="roll-minimized"><ul><li><a href="2026-12-20-ai">AI and Testing: The Hype, the Hope, the Havoc</a></li>
+<li><a href="2025-05-12-verbal-aggression">Verbal aggression for profit and fun</a></li>
 <li><a href="2025-02-10-correction-dif-plots">'DIF plots again: A correction'</a></li>
 <li><a href="2024-12-12-extend-dif-plots">Trying to extend DIF plots</a></li>
 <li><a href="2022-11-03-Minorization">Minorization and the 2PL</a></li>
@@ -55,6 +56,14 @@ small.dont-index{display:none;}
 <li><a href="2018-02-25-item-total-regressions-in-dexter">Item-total regressions in dexter</a></li>
 <li><a href="2018-02-09-dexter-is-1">dexter is 1!</a></li>
 <li><a href="2017-12-13-hello">Hello!</a></li></ul></div>
+
+## [AI and Testing: The Hype, the Hope, the Havoc](2026-12-20-ai)
+<p class="blog-authors">Ivailo Partchev</p><p>
+![](img/ai.png)
+As the many avid readers of this blog may have noticed, not much has been happening recently. The "fault" is mainly with dexter: it is a mature product now and not in need of introduction or explanation.
+In other news, I am finally giving up work: formally at Cito and informally -- who knows? As a sign of life, I offer some thoughts on how AI is influencing educational testing. 
+The pace of change is astonishing: while I was trying to explain why the use of the 2PL model (1968) in grading tests goes against all commonsense ideas of fairness, we see papers on the algorithmic fairness in AI-based tests. Will psychometrics become a mere footnote in the history of AI? I think not.
+</p>[read more...](2026-12-20-ai)
 
 ## [Verbal aggression for profit and fun](2025-05-12-verbal-aggression)
 <p class="blog-authors">Ivailo Partchev</p><p>
