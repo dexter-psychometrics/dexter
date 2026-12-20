@@ -1,5 +1,5 @@
 ---
-title: AI and Testing: The Hype, the Hope, the Havoc
+title: "AI and Testing: The Hype, the Hope, the Havoc"
 author: Ivailo Partchev
 date: '2026-12-20'
 slug: ai
@@ -9,12 +9,18 @@ tags: []
 
 ![](img/ai.png)
 
-As the many avid readers of this blog may have noticed, not much has been happening recently. The "fault" is mainly with dexter: it is a mature product now and not in need of introduction or explanation. 
+As the many avid readers of this blog may have noticed, not much has been happening recently. The "fault" is mainly with dexter: it is a mature product now and not in need of introduction or explanation.
+
 In other news, I am finally giving up work: formally at Cito and informally -- who knows? As a sign of life, I offer some thoughts on how AI is influencing educational testing. 
+
 The pace of change is astonishing: while I was trying to explain why the use of the 2PL model (1968) in grading tests goes against all commonsense ideas of fairness, we see papers on the algorithmic fairness in AI-based tests. Will psychometrics become a mere footnote in the history of AI? I think not.
+
 We can distinguish among three levels at which AI affects educational testing: the testing institute, the school, and society at large. Now that AI can grade a realistic task like the ones actually taught at school: write an essay or solve a mathematical problem without having multiple choice items as an intermediary, it appears that a congenital validity problem can be overcome. But we should not forget that Adriaan de Groot founded Cito with the motivation that objective tests could emancipate students from excessive dependence on their teachers. If the ideal development trajectory of AI is to become indistinguishable from a human teacher, then our mission remains very much the same as it was back in 1968. If, on the other hand, it can become as transparent, accountable, easily explained to the stakeholders, and scalable as a test based on the Rasch model, then the narrative will change.
+
 Schools: will they argue whether AI is admissible, or will they recognise its use as the most vital skill in the future? Such a skill must be understood, taught, and tested. This may not be too difficult logistically, but the repercussions for testing will register high on the Richter scale. Suffice to think of the agonies caused by allowing or not allowing calculators or even formula sheets.
+
 Society as a whole: now that everyone in possession of a mobile phone can have access to knowledge _and_ reasoning, discussions on educational equality or cultural capital will have to take this into account. Interindividual differences in the ability to put these resources to good use will arguably increase rather than disappear.
+
 So far, I have spoken of educational testing, leaving psychology and psychometrics aside. But never before have we been able to externalise both acquired knowledge and reasoning on such a scale. This creates fascinating challenges and opportunities for the study of fluid and crystallised intelligence.
 
 
